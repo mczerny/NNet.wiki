@@ -39,6 +39,7 @@ _layers_ should be a list of other NNet classes that are auto encoders. This is 
 
 _fine_tune_ defaults to False. If set to True, _layers_ should contain a list of pre-trained auto encoders. I tested these over MNIST digits to verify they work, but use at your own risk!
 
+<br>
 _method_ `predict(X, proba=True, layers=[])`
 
 This returns an array of predicted target values for each sample in X.
@@ -49,6 +50,7 @@ _proba_ defaults to True and will return the predicted class probabilities with 
 
 _layers_ should be a list of pre-trained auto encoders when predicting for a deep network.
 
+<br>
 _method_ `score(self, X_test, Y_test, layers=[])`
 
 This method scores the model based on test data. If classification, it will return prediction accuracy. If the model is a regressor, it will return the Mean Square Error.
